@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Awery](https://github.com/MarshMeadow/Awery)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/MrBoomDeveloper/Awery/master/app/src/androidMain/res/mipmap/ic_launcher.png" alt="Logo" height="100px" width="100px">
 
