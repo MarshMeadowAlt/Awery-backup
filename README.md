@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Awery](https://github.com/MarshMeadow/Awery) — fork of [MrBoomDeveloper/Awery](https://github.com/MrBoomDeveloper/Awery)** — mirrored copy for archival; development happens on the upstream repo.
+
+---
+
 > **Backup/clone of [MarshMeadow/Awery](https://github.com/MarshMeadow/Awery)** — mirrored copy for archival; development happens on the original repo.
 
 ---
